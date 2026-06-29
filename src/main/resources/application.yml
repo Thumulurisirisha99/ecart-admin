@@ -6,14 +6,14 @@ spring:
     name: ecart-admin
 
   datasource:
-    url: jdbc:mysql://192.168.30.72:3306/hclhrm_prod?zeroDateTimeBehavior=convertToNull&autoReconnect=true&characterEncoding=UTF-8&characterSetResults=UTF-8&useUnicode=yes&rewriteBatchedStatements=true&allowMultiQueries=true
+    url: jdbc:mysql://192.168.30.72:3306/cart?zeroDateTimeBehavior=convertToNull&autoReconnect=true&characterEncoding=UTF-8&characterSetResults=UTF-8&useUnicode=yes&rewriteBatchedStatements=true&allowMultiQueries=true
     username: appuser
     password: app123
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
     hibernate:
-      ddl-auto: none
+      ddl-auto: update
     show-sql: true
     properties:
       hibernate:
